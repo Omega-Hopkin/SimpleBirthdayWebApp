@@ -1,18 +1,10 @@
 # 🎂 Simple Birthday Web App
 
-A personal birthday website celebrating a special mutual connection.
-
-Soft claymorphism, a little confetti, a letter, a stories reel, and a place to leave a wish. Fork it, rename the hero, drop in your photos, and you have a birthday site that feels handmade rather than templated.
-
----
-
 ## Overview
 
-This is a reusable React template for a one-page-feeling birthday microsite. It was built as a warm, intimate gift: celebratory without being loud, personal without being heavy.
+A personal birthday website with soft claymorphism UI, a little confetti, a letter, a stories reel, and a place to leave a wish. Fork it, rename the hero, drop in your photos, and you have a birthday site that feels handmade rather than templated.
 
-The celebrated person is anonymous here on purpose. Swap the name, the letter, and the photos, and the whole site becomes yours.
-
-**Live demo:** add your Netlify / Vercel URL here once deployed.
+This is a reusable React template for a one-page-feeling birthday microsite. It was built as a warm, intimate gift : celebratory without being loud, personal without being heavy.
 
 ---
 
@@ -203,7 +195,7 @@ Before writing any code, early UI layouts were explored with [Google Stitch](htt
 ## A note on tone
 
 This website was created for a dear Twitter moot on her birthday.
-The public version is anonymous on purpose: the architecture, the motion, and the clay language are the point. The name, the letter, and the photos are yours to fill.
+The public version is anonymous on purpose : the architecture, the motion, and the clay language are the point. The name, the letter, and the photos are yours to fill.
 
 ---
 
