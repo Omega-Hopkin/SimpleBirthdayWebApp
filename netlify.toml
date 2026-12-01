@@ -1,0 +1,11 @@
+[build]
+  command = "bun run build"
+  publish = "dist"
+
+[build.environment]
+  NETLIFY_USE_BUN = "true"
+  BUN_VERSION = "1.0.0"
+
+# Ajoute aussi ça pour éviter les erreurs de cache
+[[plugins]]
+  package = "@netlify/plugin-functions-install-core"

@@ -1,0 +1,45 @@
+{
+  "home": {
+    "title": "Happy Birthday",
+    "personName": "My Bestie",
+    "date": "A Special Day",
+    "letterBtn": "A Letter For You",
+    "ourMoments": "Our Moments",
+    "ourMomentsDesc": "A collection of everything we've shared so far.",
+    "viewStories": "View Stories",
+    "letterCardTitle": "A Letter For You",
+    "letterCardDesc": "Words of appreciation and wishes for your special day.",
+    "readLetter": "Read Letter",
+    "leaveWish": "Leave a Wish",
+    "leaveWishDesc": "A small message, a thought or a wish? I'll read it all.",
+    "messagePlaceholder": "Write your message here"
+  },
+  "message": {
+    "title": "Send Me a Message",
+    "yourMessage": "Your Message :",
+    "messagePlaceholder": "Write your message here",
+    "addImage": "Include your custom photos here (optional) :",
+    "sentSuccess": "Message sent! I'll read it soon.",
+    "errorMinLength": "Minimum 3 characters for a message.",
+    "errorGeneric": "Something went wrong. Please try again.",
+    "errorEmail": "Please enter a valid email address.",
+    "errorRateLimit": "Too many requests. Please try again later.",
+    "errorEmpty": "Please enter a message.",
+    "sending": "Sending...",
+    "addImg": "Add an image",
+    "browse": "Browse",
+    "send": "Send"
+  },
+  "letter": {
+    "title": "Happy Birthday, My Bestie!",
+    "p1": "I'm grateful our paths crossed, and that this friendship grew into something so warm and true.",
+    "p2": "Thank you for being you — for the laughs, the late-night talks, and the way you make ordinary days feel brighter.",
+    "p3": "Wishing you a year filled with joy, peace, and everything your heart has been hoping for.",
+    "signature": "Your friend"
+  },
+  "common": {
+    "madeWith": "Made with",
+    "by": "by",
+    "author": "Omega"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "home": {
+    "title": "¡Feliz Cumpleaños",
+    "personName": "My Bestie",
+    "date": "Un Día Especial",
+    "letterBtn": "Una Carta Para Ti",
+    "ourMoments": "Los Momentos",
+    "ourMomentsDesc": "Una colección de todo lo que hemos compartido hasta ahora.",
+    "viewStories": "Ver Historias",
+    "letterCardTitle": "Una Carta Para Ti",
+    "letterCardDesc": "Palabras de aprecio y deseos para tu día especial.",
+    "readLetter": "Leer Carta",
+    "leaveWish": "Deja un Deseo",
+    "leaveWishDesc": "¿Un mensaje, un pensamiento o un deseo? Leeré todo.",
+    "messagePlaceholder": "Escribe tu mensaje aquí"
+  },
+  "message": {
+    "title": "Envíame un Mensaje",
+    "yourMessage": "Tu Mensaje :",
+    "messagePlaceholder": "Escribe tu mensaje aquí",
+    "addImage": "Incluye tus fotos personalizadas aquí (opcional) :",
+    "addImg": "Añadir imagen",
+    "sentSuccess": "¡Mensaje enviado! Lo leeré pronto.",
+    "errorMinLength": "Mínimo 3 caracteres para un mensaje.",
+    "errorGeneric": "Algo salió mal. Por favor, inténtalo de nuevo.",
+    "errorEmail": "Por favor, introduce un correo electrónico válido.",
+    "errorRateLimit": "Demasiadas solicitudes. Inténtalo de nuevo más tarde.",
+    "errorEmpty": "Por favor, escribe un mensaje.",
+    "sending": "Enviando...",
+    "browse": "Seleccionar",
+    "send": "Enviar"
+  },
+  "letter": {
+    "title": "¡Feliz cumpleaños, My Bestie!",
+    "p1": "Estoy agradecido de que nuestros caminos se hayan cruzado, y de que esta amistad se haya vuelto tan cálida y verdadera.",
+    "p2": "Gracias por ser tú: por las risas, las conversaciones y la forma en que haces que los días ordinarios brillen un poco más.",
+    "p3": "Te deseo un año lleno de alegría, paz y todo lo que tu corazón espera.",
+    "signature": "Tu amigo"
+  },
+  "common": {
+    "madeWith": "Hecho con",
+    "by": "por",
+    "author": "Omega"
+  }
+}
